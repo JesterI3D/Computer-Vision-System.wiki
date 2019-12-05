@@ -23,6 +23,3 @@ Step five - we improve the algorithm, set the angular coefficient (pi / 180 degr
 
 ![Formula for lines](https://d321jvp1es5c6w.cloudfront.net/sites/default/files/imce-user-gen/a1m4l8image6.jpg)
 
-and in the end - real-time car movement:
-
-<a href="https://vk.com/doc289323800_526692511"><img src="https://vk.com/doc289323800_526692511" title="Real time detection"/></a>
