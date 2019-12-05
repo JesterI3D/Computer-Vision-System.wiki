@@ -25,4 +25,4 @@ Step five - we improve the algorithm, set the angular coefficient (pi / 180 degr
 
 and in the end - real-time car movement:
 
-<a href="https://j.gifs.com/q7pmBD.gif"><img src="https://j.gifs.com/q7pmBD.gif" title="Real time detection"/></a>
+<a href="https://vk.com/doc289323800_526692511"><img src="https://vk.com/doc289323800_526692511" title="Real time detection"/></a>
